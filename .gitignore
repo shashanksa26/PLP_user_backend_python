@@ -1,4 +1,18 @@
+# Virtual environments
 .env/
-.env
-env
 env/
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.python-version
+*.sql
+.env.example    
